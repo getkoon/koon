@@ -1,0 +1,14 @@
+{
+  "name": "koon-local",
+  "owner": {
+    "name": "Koon"
+  },
+  "plugins": [
+    {
+      "name": "koon",
+      "source": "./koon",
+      "description": "Koon memory for Claude Code: resume card at start, decisions and dead ends kept across sessions and agents."
+    }
+  ],
+  "description": "Local marketplace for the koon plugin (Koon)."
+}

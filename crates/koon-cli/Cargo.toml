@@ -1,0 +1,30 @@
+[package]
+name = "koon-cli"
+description = "Never lose your work: the koon command line."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+readme = "../../README.md"
+keywords = ["terminal", "cli", "agents", "claude", "codex"]
+categories = ["command-line-utilities", "development-tools"]
+
+[[bin]]
+name = "koon"
+path = "src/main.rs"
+
+[dependencies]
+koon.workspace = true
+koon-tui.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+dirs.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

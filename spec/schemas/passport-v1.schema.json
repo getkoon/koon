@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/getkoon/koon/spec/schemas/passport-v1.schema.json",
+  "title": "koon Context Passport, format 1",
+  "type": "object",
+  "required": ["koon_passport", "from", "exported_at", "task", "plan", "notes"],
+  "additionalProperties": false,
+  "properties": {
+    "koon_passport": { "const": 1 },
+    "from": { "type": "string" },
+    "exported_at": { "type": "integer" },
+    "task": {
+      "type": "object",
+      "required": ["key", "title", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "key": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": ["string", "null"] },
+        "status": { "enum": ["todo", "in_progress", "done"] }
+      }
+    },
+    "plan": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text", "done"],
+        "additionalProperties": false,
+        "properties": { "text": { "type": "string" }, "done": { "type": "boolean" } }
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["kind", "source", "text", "at"],
+        "additionalProperties": false,
+        "properties": {
+          "kind": { "enum": ["decision", "dead_end", "finding", "next", "note"] },
+          "source": { "enum": ["observed", "declared", "verified"] },
+          "text": { "type": "string" },
+          "actor": { "type": ["string", "null"] },
+          "at": { "type": "integer" }
+        }
+      }
+    }
+  }
+}

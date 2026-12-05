@@ -1,0 +1,8 @@
+{
+  "name": "koon",
+  "version": "0.1.0",
+  "description": "Koon memory for Claude Code: the resume card of your task at start, decisions and dead ends kept across sessions and agents, tests tied to the code they ran on. Needs the `koon` binary in PATH.",
+  "author": { "name": "Koon" },
+  "license": "MIT OR Apache-2.0",
+  "keywords": ["memory", "handoff", "resume", "tasks"]
+}

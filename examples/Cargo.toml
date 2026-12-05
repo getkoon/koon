@@ -1,0 +1,24 @@
+[package]
+name = "koon-examples"
+description = "Runnable examples of building on the koon SDK."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dev-dependencies]
+koon.workspace = true
+anyhow.workspace = true
+
+[[example]]
+name = "resume_card"
+path = "resume_card.rs"
+
+[[example]]
+name = "work_graph"
+path = "work_graph.rs"
+
+[lints]
+workspace = true

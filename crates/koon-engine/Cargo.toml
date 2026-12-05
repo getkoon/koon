@@ -1,0 +1,28 @@
+[package]
+name = "koon-engine"
+description = "koon's engine: the model of agentic work and its memory, stored in SQLite."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+keywords = ["agents", "memory", "sqlite", "work-graph"]
+categories = ["development-tools"]
+
+[dependencies]
+anyhow.workspace = true
+dirs.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+# Cells and graphemes for cutting text (src/fit.rs).
+unicode-segmentation.workspace = true
+unicode-width.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true
